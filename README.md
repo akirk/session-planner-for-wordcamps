@@ -97,3 +97,7 @@ The companion view can also display links to Google Maps and OpenStreetMap for v
 ### 1.0.0
 
 Initial release.
+
+### Talks App discovery
+
+When Talks App is installed, Session Planner contributes its cached WordCamp Central events through `talks_app_discover_events`. In Talks App, use **Discover conferences** and **Watch conference** to save private speaking research. This integration does not select a WordCamp, create an attendance plan, or submit a proposal. It supplies event dates and locations; CFP information is not currently included. Neither plugin depends on the other.
