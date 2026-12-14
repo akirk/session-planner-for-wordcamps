@@ -4,7 +4,7 @@
 - Tags: events, schedule, conference, planner, wp-app
 - Requires at least: 6.0
 - Requires PHP: 7.4
-- Tested up to: 7.1
+- Tested up to: 7.2
 - Stable tag: 1.0.0
 - License: GPL-2.0-or-later
 - License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -80,6 +80,10 @@ This plugin uses public REST APIs to provide event and schedule data:
 These requests are made by your WordPress site and do not require API keys. The plugin sends the selected event URL and normal REST request parameters needed to fetch public schedule data. No personal data of your site's users is transmitted.
 
 The companion view can also display links to Google Maps and OpenStreetMap for venue addresses. Those map services are opened only when a user clicks the map links; no request is made to them otherwise.
+
+## Talks App discovery
+
+When Talks App is installed, Session Planner contributes its cached WordCamp Central events through `talks_app_discover_events`. In Talks App, use **Discover conferences** and **Watch conference** to save private speaking research. This integration does not select a WordCamp, create an attendance plan, or submit a proposal. It supplies event dates and locations; CFP information is not currently included. Neither plugin depends on the other.
 
 ## Screenshots
 

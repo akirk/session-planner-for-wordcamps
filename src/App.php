@@ -15,6 +15,7 @@ class App extends BaseApp {
 
     public function __construct() {
         $this->api = new WordCampApi();
+        add_filter( 'talks_app_discover_events', [ new TalksDiscovery( $this->api ), 'events' ], 10, 2 );
         $this->repository = new PlannerRepository( $this->api );
         $this->rest_controller = new RestController( $this->api, $this->repository );
         $this->abilities = new Abilities( $this->api, $this->repository );
